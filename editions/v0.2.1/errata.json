@@ -1,0 +1,119 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24442716",
+  "base_archive_sha256": "f430f4e3b4355fb6aaeb8421dea7c75bcf0618f27329b40fb3f2fffda50093f9",
+  "concept_doi": "10.5281/zenodo.24442553",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f025-L-06",
+      "json_path": "pages[24].surfaces[1].units[5].text",
+      "start": 0,
+      "end": 0,
+      "before": "",
+      "after": "號",
+      "result_unit": "f025-L-06",
+      "result_json_path": "pages[24].surfaces[1].units[5].text",
+      "result_start": 0,
+      "result_end": 1,
+      "candidate": "號",
+      "decision": "補漏",
+      "reason": "本欄「罵」上另有獨立「號」字，與同欄正文同字級。前欄末字為「叫」，未重錄。",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NCL-06117_%E5%AF%B6%E7%B4%A0%E5%90%8D%E8%A8%80%E7%A7%98%E9%8C%84.pdf#page=25",
+      "image_sha256": "7a7c4384232ded2e5d92642809e6d64ad10a05495e00ea5df5cfc376e3350ecb",
+      "base_image_sha256": "ea5007fb4858d15b126b503cae74b2072e6ceeb4570cc2ec72b1ae769bf3bf33",
+      "image_size": [
+        1560,
+        1320
+      ],
+      "bbox": [
+        258,
+        195,
+        304,
+        1214
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f043-R-10",
+      "json_path": "pages[42].surfaces[0].units[9].text",
+      "start": 14,
+      "end": 15,
+      "before": "積",
+      "after": "年",
+      "result_unit": "f043-R-10",
+      "result_json_path": "pages[42].surfaces[0].units[9].text",
+      "result_start": 14,
+      "result_end": 15,
+      "candidate": "年",
+      "decision": "採改",
+      "reason": "雖有紅字疊壓，仍見橫畫連中豎並向下出頭，未見禾旁，暫讀「年」。",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/NCL-06117_%E5%AF%B6%E7%B4%A0%E5%90%8D%E8%A8%80%E7%A7%98%E9%8C%84.pdf#page=43",
+      "image_sha256": "794e105245e485c3aebb18b401e3960f7ff2a8e0a05399d991dde4daeecbe451",
+      "base_image_sha256": "4746ceff9fe3419af387b5ac11348da0b1027882a97cdd48f6914816278baee7",
+      "image_size": [
+        1560,
+        1320
+      ],
+      "bbox": [
+        657,
+        195,
+        703,
+        1207
+      ]
+    }
+  ],
+  "retained": [],
+  "index_alignment": [
+    {
+      "action": "retire_previous_span",
+      "record": {
+        "unit_id": "f004-L-08",
+        "char_offset_0based": 0,
+        "surface_text": "〔翻？〕"
+      },
+      "prior_change_index": 0
+    },
+    {
+      "action": "retire_previous_span",
+      "record": {
+        "unit_id": "f004-L-09",
+        "char_offset_0based": 0,
+        "surface_text": "〔瘡？〕"
+      },
+      "prior_change_index": 1
+    },
+    {
+      "action": "retire_previous_span",
+      "record": {
+        "unit_id": "f023-L-01",
+        "char_offset_0based": 0,
+        "surface_text": "〔癘？〕"
+      },
+      "prior_change_index": 3
+    },
+    {
+      "action": "retire_previous_span",
+      "record": {
+        "unit_id": "f023-L-02",
+        "char_offset_0based": 0,
+        "surface_text": "〔癘？〕"
+      },
+      "prior_change_index": 4
+    },
+    {
+      "action": "index_existing_alternatives",
+      "record": {
+        "unit_id": "f032-L-02",
+        "surface_text": "〔菖／羔〕",
+        "char_offset_0based": 5
+      },
+      "prior_change_index": 5
+    }
+  ],
+  "index_note": "另依前版 corrections.json 同步疑字索引。第 4、23 幅的正文已有前版修訂，將四筆舊定位存入校記。第 32 幅「〔菖／羔〕」補列定位。這項同步不更動字句的取文，未新增回圖裁定。"
+}

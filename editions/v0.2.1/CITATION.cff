@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "寶素名言秘錄(臺灣國家圖書館 06117) / Bao su ming yan mi lu [Collected Medical Sayings of Baosu]: Transcription Dataset",
+  "version": "0.2.1",
+  "message": "Please cite this dataset version and source copy.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "repository-code": "https://github.com/poplolioi11/ncl-06117-bao-su-ming-yan-mi-lu",
+  "keywords": [
+    "寶素名言秘錄",
+    "蔣寶素",
+    "漢文醫學",
+    "醫經",
+    "手稿",
+    "Bao su ming yan mi lu",
+    "Jiang Baosu",
+    "Qing medical manuscripts",
+    "診斷",
+    "Diagnosis",
+    "中國醫學",
+    "Chinese medicine",
+    "疾病分類",
+    "Disease classification",
+    "History of Medicine",
+    "醫學史",
+    "History of Chinese medicine",
+    "中國醫學史",
+    "Qing medicine",
+    "清代醫學",
+    "Medicine",
+    "醫學",
+    "Historical nosology",
+    "歷史疾病分類",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Medical illustrations",
+    "醫學圖像",
+    "Medical history of China"
+  ],
+  "url": "https://github.com/poplolioi11/ncl-06117-bao-su-ming-yan-mi-lu/releases/tag/v0.2.1"
+}
